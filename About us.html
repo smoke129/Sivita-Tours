@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Sivita Tours</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      background: #f9f9f9;
+      color: #333;
+      padding-top: 10px;
+    }
+
+    /* Navbar */
+    header {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      left: 0;
+      background: rgba(0, 0, 0, 0.7);
+      color: #fff;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+      color: #ffcc00;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #ffcc00;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 2rem 1rem 0 1rem;
+    }
+
+    .about {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      margin-bottom: 2rem;
+    }
+
+    .about h2 {
+      color: #222;
+      margin-bottom: 1rem;
+      font-size: 2rem;
+      text-align: center;
+    }
+
+    .about p {
+      margin-bottom: 1rem;
+      font-size: 1.05rem;
+    }
+
+    .mission-vision {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .card {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      color: #004d40;
+      margin-bottom: 1rem;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      padding: 2rem 1rem;
+      text-align: center;
+      position: fixed;
+      width: 100%;
+    }
+
+    footer p {
+      margin: 0.5rem 0;
+    }
+
+    footer a {
+      color: #ffcc80;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    footer a:hover {
+      text-decoration: underline;      
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Sivita Tours</h1>
+        <nav>
+      <ul>
+        <li><a href="test.html">Home</a></li> |
+        <li><a href="test2.html">About us</a></li> |
+        <li><a href="test3.html">Packages</a></li> |
+        <li><a href="test4.html">Gallery</a></li> |
+        <li><a href="contact.html">Contact</a></li> |
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <section class="about">
+      <h2>Who We Are</h2>
+      <p>Sivita Tours is a premier tourism company dedicated to showcasing the rich cultural heritage, breathtaking landscapes, and vibrant wildlife of Rwanda and beyond. Inspired by the vision of sustainable tourism, we connect travelers to authentic experiences while empowering local communities.</p>
+      <p>From the majestic gorillas of Volcanoes National Park to the serene waters of Lake Kivu and the buzzing life of Kigali, our mission is to ensure every journey leaves unforgettable memories.</p>
+    </section>
+
+    <section class="mission-vision">
+      <div class="card">
+        <h3>Our Mission</h3>
+        <p>To promote responsible and sustainable tourism that enhances conservation, supports local livelihoods, and offers travelers meaningful adventures.</p>
+      </div>
+
+      <div class="card">
+        <h3>Our Vision</h3>
+        <p>To be the leading tourism company in Africa, recognized for excellence, cultural authenticity, and our contribution to sustainable development.</p>
+      </div>
+
+      <div class="card">
+        <h3>Our Values</h3>
+        <p>We value sustainability, hospitality, cultural respect, and innovation. Every experience we offer reflects our passion for people and the planet.</p>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Sivita Tours. All Rights Reserved.</p>
+    <p>Follow us on <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">Twitter</a></p>
+  </footer>
+
+</body>
+</html>
